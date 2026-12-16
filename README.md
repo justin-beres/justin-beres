@@ -1,5 +1,8 @@
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=FFFFFF)
 
+![Public Repos](https://shields.io)
+
+
 <!--
 **justin-beres/justin-beres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=black)
