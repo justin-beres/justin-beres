@@ -1,6 +1,5 @@
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=FFFFFF) https://img.shields.io/github/commit-activity/y/justin-beres/channel-model-streamlit-app
 
-![Public Repos](https://shields.io)
 
 
 <!--
