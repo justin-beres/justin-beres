@@ -1,4 +1,4 @@
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=FFFFFF) ![project-01](https://img.shields.io/github/commit-activity/y/justin-beres/channel-model-streamlit-app)
+![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=FFFFFF) 
 
 
 
@@ -7,6 +7,9 @@
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=Python&logoColor=FFE873)
+
+
+![project-01](https://img.shields.io/github/commit-activity/y/justin-beres/channel-model-streamlit-app)
 
 ## Hi there 👋
 
