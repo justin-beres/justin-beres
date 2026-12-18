@@ -11,7 +11,7 @@ My professional experience combines executive leadership, engineering management
 
 #### Engineering Portfolio
 
-My selected projects demonstrate engineering capabilities across the following disciplines:
+My selected projects:
 
 | Discipline | Areas of Focus |
 |---|---|
