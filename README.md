@@ -4,14 +4,15 @@
 
  **IoT | Embedded Systems | Software Architecture | Product Development**
 
-
 I lead the development and commercialization of technology products spanning embedded electronics, connected devices, cloud infrastructure, software applications and data analytics.
 
 My professional experience combines executive leadership, engineering management, hands-on technology development, manufacturing and commercial operations.
 
+<br>
+
 #### Engineering Portfolio
 
-My selected projects:
+Selected projects:
 
 | Discipline | Areas of Focus |
 |---|---|
@@ -22,6 +23,7 @@ My selected projects:
 | Analytics & Decision Support | Event processing, simulation and quantitative modeling |
 | Enterprise Applications | Manufacturing, financial and operational systems |
 
+<br>
 
 #### Professional Background
 
