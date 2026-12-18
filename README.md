@@ -1,6 +1,6 @@
-# Justin Beres
+## Justin Beres
 
-### Engineering Leader & Developer
+#### Engineering Leader & Developer
 
  **IoT | Embedded Systems | Software Architecture | Product Development**
 
@@ -9,7 +9,7 @@ I lead the development and commercialization of technology products spanning emb
 
 My professional experience combines executive leadership, engineering management, hands-on technology development, manufacturing and commercial operations.
 
-## Engineering Portfolio
+#### Engineering Portfolio
 
 My selected projects demonstrate engineering capabilities across the following disciplines:
 
@@ -23,7 +23,7 @@ My selected projects demonstrate engineering capabilities across the following d
 | Enterprise Applications | Manufacturing, financial and operational systems |
 
 
-## Professional Background
+#### Professional Background
 
 My leadership experience spans executive management of industrial and electronics businesses, international operations, organizational development, technology commercialization, and connected-product development.
 
