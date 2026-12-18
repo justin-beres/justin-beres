@@ -1,6 +1,6 @@
 ## Justin Beres
 
-#### Engineering Leader & Developer
+### Engineering Leader & Developer
 
  **IoT | Embedded Systems | Software Architecture | Product Development**
 
